@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>assignment 2 </h2>
+<script>
+    //no1
+  let number = 2;
+  if (number > 0){
+    console.log("positive");
+  }else if(number =0){
+    console.log("zero");
+  }else{console.log("negative")}
+</script>
+<script>
+    //no2
+  let age = 70
+  if(age <18 ){
+    console.log("you're a minor");
+  }else if(age > 59){
+    console.log("You are a senior citizen");
+  }else{console.log("you are an adult")}
+</script>
+<script>
+    //no3
+  let digit = 13;
+  if (digit % 2 == 0 ){
+    console.log("even number");
+  }else (console.log("odd number"))
+</script>
+<script>
+    //no4
+  let grade = 80;
+  if (grade >= 90 ){
+    console.log("A");
+  }else if (grade >= 80 ){
+    console.log("B");
+  }else if (grade >= 70 ){
+    console.log("c");
+  }else if (grade >= 60 ){
+    console.log("D");
+  }else {console.log("F")}
+</script> 
+<script>
+    // no 5
+    let days = "Monday";
+    switch (days){
+        case"Sunday":
+        console.log(0);
+        break;
+        case"Monday":
+        console.log(1);
+        break;
+        case"Tuesday":
+        console.log(2);
+        break;
+        case"Wednesday":
+        console.log(3);
+        break;
+        case"Thursday":
+        console.log(4);
+        break;
+        case"Friday":
+        console.log(5);
+        break;
+        case"Saturday":
+        console.log(6);
+    }
+</script>
+<script>
+    // no6
+    let furit = "gauva";
+    switch("fruit"){
+        case"apple":
+        console.log("apple is red");
+        break;
+        case"banana":
+        console.log("banana is yellow");
+        break;
+        case"orange":
+        console.log("orangeis orange")
+        break;
+        default:
+        console.log("unknown fruit")
+    }
+</script>
+<script>
+    //no9
+    let balance = 500
+    if (balance >=500){
+        console.log("Withdrawal Successful!")
+    }else {("Insufficient funds!")}
+</script>
+<script>
+    //no10
+    let traffic = "red";
+    switch("traffic"){
+        case"red":
+        console.log("stop");
+        break;
+        case"yellow":
+        console.log("get ready");
+        break;
+        case"green":
+        console.log("go")
+        break;
+        default:
+        console.log("invalid color ")
+    }
+</script>
+<script>
+  //no 7
+  let num = 20;
+  let message = num > 10 ? "Big Number" : "Small Number";
+  console.log(message);
+</script>
+
+<script>
+  //no 8 
+  let year = 366;
+  let leap = year  % 4 ==0 ? "year" : "leap year";
+  console.log(leap);
+</script>
+
+
+
+
+
+
+
+<h1>assignment 1</h1>
+<script>
+    //no1
+    let arrayyy=[1,2,3,4,5,6,7,8,9,10]
+    let answerr = arrayyy.map((x) => x*2 )
+    console.log(answerr)
+  </script>
+
+  <script>
+    //no2
+    let array=[45,67,89,34,90,76,54]
+    let answer = array.filter((x) => x>60 )
+    console.log(answer)
+  </script>
+
+  <script>
+    //no4
+    let namesss = ["Apple", "Banana", "Mango" ,"Orange", "Pear"];
+    console.log(namesss.slice(0,3));
+  </script>
+  <script>
+    //no5
+    let namess = ["Apple", "Banana", "Mango" ,"Orange", "Pear"];
+    namess.splice(2,1,"Grapes");
+    console.log(namess)
+  </script>
+
+  <script>
+    //no6
+    let scores = [45,80,67,89,96];
+    let bestScores = scores.find(score => score>80);
+    console.log(bestScores)
+  </script>
+
+  <script>;
+  //no7
+    let fruits = ["Guava", "Pineapple", "Cherry"];
+    console.log(fruits.toUpperCase);
+  </script>
+
+  <script>
+    //no8
+  let names = ["John","Jane", "Mark","Mary"];
+  let hasMark = names.includes("Mark");
+  console.log(hasMark)
+  </script>
+
+  <script>
+    //no9
+    let numbers =[12,5,23,8,1];
+    numbers.sort((a,b)=> a-b);
+    console.log(numbers);
+  </script>
+
+  <script>
+    //no10
+    let food = ["rice", "fish"];
+    let appetizer = ["cake","yhougourt"];
+    let combinedDiet = food.concat(appetizer);
+    console.log(combinedDiet);
+  </script>
+</body>
+</html>
